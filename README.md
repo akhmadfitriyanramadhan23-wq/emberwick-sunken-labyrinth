@@ -53,6 +53,20 @@ your clock run out.
 | 1 / 2 / 3 or click | Pick a boon between levels |
 | ENTER | Start / run it again |
 
+## Thief's notes
+
+- Watch the detection eye above a warden: it fills faster the closer you stand,
+  and breaking line-of-sight lets it drain — a corner is worth more than speed.
+- Sprint only on straight, empty corridors. Hounds track the noise, not the
+  sight of you, so a quiet walk past a hound beats a loud dash around it.
+- Save firefly decoys for the key rooms. One decoy that pulls two wardens off a
+  door is worth more than three that pull one warden off a corridor.
+- Oil is a clock too. If the lantern radius shrinks below the next doorway,
+  detour for a flask before you commit to a key route, not after.
+- Draft boons for the level ahead, not the one behind: Silent Slippers before
+  the hound-heavy galleries, Bright Wick before the fog closes in, and Aegis
+  of Ash once the Lantern-Eater starts drinking your oil on sight.
+
 ## Run it
 
 ```sh
